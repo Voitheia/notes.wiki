@@ -66,6 +66,12 @@ Pivoting
 Rotten Potato
 * https://foxglovesecurity.com/2016/09/26/rotten-potato-privilege-escalation-from-service-accounts-to-system/
 
+Doublebulsar
+* https://blog.rapid7.com/2019/10/02/open-source-command-and-control-of-the-doublepulsar-implant/
+
+Cmd.exe obfuscation and detection
+* https://www.fireeye.com/content/dam/fireeye-www/blog/pdfs/dosfuscation-report.pdf
+
 ***
 
 ### Other Wikis
@@ -99,6 +105,7 @@ Boxes
 * https://www.offensive-security.com/labs/individual/
 
 Courses
-* 
-* 
-* 
+* https://www.udemy.com/course/practical-ethical-hacking/
+* https://www.udemy.com/course/windows-privilege-escalation/
+* https://www.udemy.com/course/windows-privilege-escalation-for-beginners/
+* https://academy.hackthebox.eu/dashboard
