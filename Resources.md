@@ -117,3 +117,9 @@ Courses
 * https://www.udemy.com/course/windows-privilege-escalation/
 * https://www.udemy.com/course/windows-privilege-escalation-for-beginners/
 * https://academy.hackthebox.eu/dashboard
+
+CTFs
+* https://ctftime.org
+* https://www.majorleaguecyber.org/
+* https://0x0539.net/
+* https://www.ctf.live
