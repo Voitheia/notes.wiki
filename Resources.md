@@ -87,6 +87,14 @@ Total OSCP Guide
 ***
 
 ### Books
+* https://www.amazon.com/gp/product/1593275900/
+* https://www.amazon.com/gp/product/1494295504
+* https://www.amazon.com/gp/product/154101636X
+* https://www.amazon.com/gp/product/1593278551/
+* https://www.amazon.com/gp/product/1593275641
+* https://www.amazon.com/gp/product/1980901759
+* https://www.amazon.com/gp/product/149191095X
+* https://www.amazon.com/gp/product/1118026470/
 
 ***
 
